@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+*.egg-info/
+.ipynb_checkpoints
+*.log
+results/
+outputs/
+.claude/settings.local.json
